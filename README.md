@@ -2,6 +2,15 @@
 
 Next.js App Router + React 的独立商品图创作工作台。浏览器通过本站服务端接入 Dify Chatflow，没有 iframe。
 
+- 产品介绍（GitHub Pages）：https://bennykb0824-prog.github.io/yingwu-product-agent/
+- 在线生成器（Vercel）：https://yingwu-product-agent.vercel.app/
+
+## 介绍页维护
+
+`docs/` 是独立的静态介绍页，包含功能说明、使用流程、可切换的真实生成示例与在线工作台入口。GitHub Pages 从 `main` 分支的 `/docs` 发布，不包含服务端接口或密钥。修改此目录并推送到 `main` 后会自动更新介绍页；不影响现有 Vercel 生成器。页面素材位于 `docs/assets/`，为本项目已验证的 AI 生成示例。
+
+本地预览介绍页：`python3 -m http.server 4173 --bind 127.0.0.1 --directory docs`。
+
 ## 本地启动
 
 ```sh
